@@ -1,5 +1,5 @@
-# Use Python 3.12 slim image for smaller size
-FROM python:3.12-slim
+# Use Python 3.11 slim image for broader compatibility
+FROM python:3.11-slim
 
 # Set working directory
 WORKDIR /app
